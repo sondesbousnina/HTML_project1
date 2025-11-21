@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mémories</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mémories: Fine Art and Painting</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Mémories</a></li>
+                <li><a href="#paintings">Paintings</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to Mémories</h2>
+            <p>Explore moments captured on canvas. Each piece is a shared **mémorie**.</p>
+            <figure>
+                <iframe 
+                    src="https://www.youtube.com/embed/Pk7j17Jjnak" 
+                    title="YouTube video player" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </figure>
+        </section>
+
+        <hr>
+
+        <section id="about">
+            <h2> About Mémories</h2>
+            <article>
+                <h3>Our Philosophy</h3>
+                <p>Mémories is more than just art; it's a dedication to preserving the **ephemeral beauty** of everyday life. Our paintings use vibrant colors and emotional depth to tell a story.</p>
+            </article>
+            <article>
+                <h3>Our Mediums</h3>
+                <h4>Commonly Used Mediums:</h4>
+                <ul>
+                    <li>Oil on Canvas</li>
+                    <li>Watercolor Sketches</li>
+                    <li>pensil sketches </li>
+                </ul>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="paintings">
+            <h2>  The Collection</h2>
+            <p>Explore a selection of our available original artworks, each one a unique moment captured in color and texture.</p>
+
+            <hr>
+
+            <figure>
+                    <img src="./images/1.jpg" alt="Exclusive Pink Floral Painting with Raised Texture" width="100%">
+                <figcaption>
+                    <h3>Vibrant Textural Blossoms</h3>
+                    <p>Discover an explosion of beauty and texture with this exclusive artwork from 'Memories'. Painted in **acrylic** on a **70x90 cm** canvas, this unique creation stands out with its delicately **raised flower petals**, offering a captivating visual and tactile experience and capturing the vitality and grace of nature.</p>
+                    <p><strong>Price: 250 DT</strong></p>
+                </figcaption>
+            </figure>
+
+            <hr>
+
+            <figure>
+                    <img src="./images/2.jpg" alt="Delicate Watercolor-Style Acrylic Portrait of a Girl" width="100%">
+                <figcaption>
+                    <h3>Watercolor Sketch </h3>
+                    <p>A delicate portrait emerges, a **handmade acrylic sketch** of a girl rendered with the soft, flowing touch of **aquarelle techniques**, on a canvas measuring **42x60 cm**. The artwork captures a quiet moment, the gentle blend of colors and lines evoking a sense of youthful serenity.</p>
+                    <p><strong>Price: 300 DT</strong></p>
+                </figcaption>
+            
+            <hr>
+
+            <figure>
+                    <img src="./images/3.jpg" alt="Delicate Watercolor-Style Acrylic Portrait of a Girl" width="100%">
+                <figcaption>
+                    <h3>Untamed Energy: The Black Stallion</h3>
+                    <p>From the 'Mémories' collection, a powerful **black horse bursts forth**, its energy captured in **dynamic acrylic strokes** across the white canvas. Measuring **70x90 cm**, the painting's bold contrast and fluid lines convey a sense of untamed movement and a raw, emotional intensity.</p>
+                    <p><strong>Price: 450 DT</strong></p>
+                </figcaption>
+        </section>
+
+        <hr>
+
+        <section id="offers">
+            <h2>Special Offers</h2>
+            <p>Don't miss out on exclusive prints and limited-edition series, plus special discounts for specific clients.</p>
+
+            <article>
+                <h3>Client-Specific Discounts</h3>
+                <ul>
+                    <li>
+                        <strong>Business Companies:</strong> Get **20% off** when you purchase a set of 10 or more paintings for corporate collections or office decor.
+                    </li>
+                    <li>
+                        <strong>Newly Married Couples:</strong> Receive **10% off** every painting to help you start your new home with beautiful, meaningful art from Mémories.
+                    </li>
+                </ul>
+            </article>
+
+            <article>
+                <h3>General Promotions</h3>
+                <p>Available to all clients:</p>
+                <ol>
+                   <li>**Commissions:** 10% off for first-time clients.</li> 
+                   <li>**Annual Sale:** 15% off all available originals every December.</li>
+                </ol>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Get in Touch</h2>
+            <form action="/submit-form" method="POST">
+                <fieldset>
+
+                    <label for="name">Your Name:</label>
+                    <input type="text" id="name" name="user_name" required>
+                    <br><br>
+
+                    <label for="email">Your Email:</label>
+                    <input type="email" id="email" name="user_email" required>
+                    <br><br>
+                    
+                    <label for="topic">Inquiry Topic:</label>
+                    <select id="topic" name="inquiry_topic">
+                        <option value="general">General Question</option>
+                        <option value="commission">Commission Request</option>
+                        <option value="purchase">Purchase Inquiry</option>
+                    </select>
+                    <br><br>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="user_message" rows="5" required></textarea>
+                    <br><br>
+
+                    <input type="checkbox" id="newsletter" name="newsletter_signup">
+                    <label for="newsletter">Sign up for the "Mémories" newsletter.</label>
+                    <br><br>
+
+                    <button type="submit">Send Message</button>
+                    <button type="reset">Clear Form</button>
+
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+  <p>Follow us on: 
+        <a href="https://www.facebook.com/By.Sondes.Bousnina?locale=fr_FR" target="_blank" title="Follow Mémories on Facebook">
+            <i class="fab fa-facebook-square" style="font-size: 32px; color: #3b5998;"></i>
+        </a>
+        <a href="https://www.instagram.com/sondes_bousnina/" target="_blank" title="Follow Mémories on Instagram">
+            <i class="fab fa-instagram-square" style="font-size: 32px; color:  #E1306C;"></i>
+        </a>
+    </p>
+    </footer>
+
+</body>
+</html>
